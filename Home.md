@@ -13,7 +13,9 @@ Information about setting up your development environment, including:
   - [Windows](Windows-setup) and
   - [Mac](Mac-setup)
 
+<!--
 - [Frequent errors](Frequent-errors)
+-->
 
 ## Explore
 
