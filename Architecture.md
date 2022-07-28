@@ -16,7 +16,7 @@ The architecture proposes a microservice oriented architecture implementation wi
 
 Domain events are handled in the ordering microservice, by using [MediatR](https://github.com/jbogard/MediatR), a simple in-process implementation the Mediator pattern.
 
-![](images/Architecture/eshoponcontainers-arquitecture.png)
+![](images/Architecture/eshoponcontainers-arquitecture.png)![](https://github.com/weishengwu/eShopOnContainers.wiki-msft/blob/main/images/Architecture/eshoponcontainers-arquitecture.png)
 
 ## EventBus
 
