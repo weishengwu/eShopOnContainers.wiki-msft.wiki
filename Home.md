@@ -11,7 +11,10 @@ Information about setting up your development environment, including:
 - [System requirements](System-requirements) and setup steps for
 
   - [Windows](Windows-setup) and
+
+<!--
   - [Mac](Mac-setup)
+-->
 
 <!--
 - [Frequent errors](Frequent-errors)
