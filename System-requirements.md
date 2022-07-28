@@ -19,6 +19,7 @@ If your system is OK with the Docker requirements above, you'll be fine for VS t
 
 - Continue to the [Windows setup wiki page](Windows-setup).
 
+<!--
 ## Mac
 
 ### Recommended Hardware requirements for Mac
@@ -38,3 +39,5 @@ If your system is OK with the Docker requirements above, you'll be fine for VS t
 - Begin by installing Docker Desktop for Mac following the instructions in <https://docs.docker.com/docker-for-mac/install/>.
 
 - Continue to the [Mac setup wiki page](Mac-setup).
+
+-->
