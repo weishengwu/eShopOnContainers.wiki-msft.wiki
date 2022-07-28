@@ -10,9 +10,6 @@
 - [System requirements](System-requirements)
 - Development setup
   - [Windows](Windows-setup)
-  - [Mac](Mac-setup)
-  - [Xamarin](Xamarin-setup)
-- [Databases & containers](Databases-and-containers)
 
 ### Concepts
 
