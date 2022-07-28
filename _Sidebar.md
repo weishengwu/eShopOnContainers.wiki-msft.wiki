@@ -1,7 +1,6 @@
 ### eShopOnContainers
 
 - [Home](Home)
-- [Release notes](Release-notes)
 - [Roadmap](Roadmap)
 - [e-books](eBooks)
 - [Follow updates](https://github.com/dotnet-architecture/News/issues?q=is%3Aopen+is%3Aissue)
@@ -15,9 +14,7 @@
   - [Xamarin](Xamarin-setup)
 - [Databases & containers](Databases-and-containers)
 
-#### [FREQUENT ERRORS](Frequent-errors)
-
-### Explore
+### Concepts
 
 - [Architecture](Architecture)
   - [BFF implementation](BFF-implementation)
