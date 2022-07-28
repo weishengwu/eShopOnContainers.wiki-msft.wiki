@@ -1,9 +1,7 @@
-### eShopOnContainers
+### FNF eShopOnContainers
 
 - [Home](Home)
-- [Roadmap](Roadmap)
-- [e-books](eBooks)
-- [Follow updates](https://github.com/dotnet-architecture/News/issues?q=is%3Aopen+is%3Aissue)
+
 
 ### Getting started
 
