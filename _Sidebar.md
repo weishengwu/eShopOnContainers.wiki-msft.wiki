@@ -48,6 +48,7 @@
 
 - [Docker host](Docker-host)
 
+<!--
 #### Cloud
 
 - [Azure Kubernetes Service (AKS)](Deploy-to-Azure-Kubernetes-Service-(AKS))
@@ -58,6 +59,8 @@
 - [Deploying Azure resources](Deploying-Azure-resources)
 
 #### [Other Deployment Scenarios](Other-Deployment-Scenarios)
+
+-->
 
 ### DevOps
 
