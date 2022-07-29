@@ -42,7 +42,6 @@
 #### Local
 
 - [Kubernetes](Deploy-to-Local-Kubernetes)
-- [Kubernetes - Archived](Deploy-to-Local-Kubernetes-Archived)
 - [Windows containers](Deploy-to-Windows-containers)
 
 #### Production (generic)
