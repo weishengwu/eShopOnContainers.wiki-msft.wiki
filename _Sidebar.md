@@ -8,6 +8,7 @@
 - [System requirements](System-requirements)
 - Development setup
   - [Windows](Windows-setup)
+  - [Docker](docker-setup)
 
 ### Concepts
 
